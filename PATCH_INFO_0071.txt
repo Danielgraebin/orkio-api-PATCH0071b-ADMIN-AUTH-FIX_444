@@ -1,0 +1,1 @@
+PATCH0071: Admin auth via JWT role=admin OR X-Admin-Key; remove startup hard requirement for ADMIN_API_KEY.
